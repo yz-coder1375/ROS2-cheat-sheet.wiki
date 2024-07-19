@@ -72,7 +72,43 @@ setup(
 
 ```
 ## Run the NODE
-You can finally run the node using package name and node name:
+You first need to build the ws:
+```
+colcon build
+```
+And then you can finally run the node using package name and node name:
 ```
 ros2 run my_py_pkg py_node
+```
+
+### Sample of a counter node 
+
+```
+#!/usr/bin/env python3
+import rclpy
+from rclpy.node import Node
+
+
+class MyNode(Node):
+
+    def __init__(self):
+        super().__init__("py_test")
+        self.counter_ = 0
+        self.get_logger().info("Hello ROS2")
+        self.create_timer(0.5, self.timer_callback)
+
+    def timer_callback(self):
+        self.counter_ += 1
+        self.get_logger().info("Hello " + str(self.counter_))
+
+
+def main(args=None):
+    rclpy.init(args=args)
+    node = MyNode()
+    rclpy.spin(node)
+    rclpy.shutdown()
+
+
+if __name__ == "__main__":
+    main()
 ```
