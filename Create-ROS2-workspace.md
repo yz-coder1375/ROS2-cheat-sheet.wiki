@@ -1,6 +1,8 @@
 first you need to make a directory using:
 
-``mkdir your_ws``
+```
+mkdir your_ws
+```
 
 then you need to build the directory using **colcon** :
 
