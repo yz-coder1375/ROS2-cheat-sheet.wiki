@@ -52,6 +52,7 @@ def main(args=None):
 if __name__ == "__main__":
     main()
 ```
+> **NOTE:** we just need to add the publisher address to the entry points of the **setup.py** file in the pkg directory.
 
 > **NOTE:** As we are using example_interfaces for our publisher we need to add the dependency in **package.XML** file.
 
