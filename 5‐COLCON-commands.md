@@ -23,7 +23,7 @@ colcon build
 colcon build --packages-select my_pkg_name
 ```
 ### SYMLINK
-If you don't want to build the package every time you change a python code, you need to build the WS or package as bellow:
+If you don't want to build the package every time you change a Node code, you need to build the WS or package as bellow:
 ```
 colcon build --symlink-install
 ```
