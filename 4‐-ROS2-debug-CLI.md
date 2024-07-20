@@ -11,7 +11,7 @@ ros2 node list
 ```
 ros2 node info /node_name 
 ```
-### To change a node name at runtime and forexample run it multiple times:
+### To change a node name at runtime and for example run it multiple times:
 ```
 ros2 run pkg_name executable_name --ros-args --remap __node:=new_name
 ```
