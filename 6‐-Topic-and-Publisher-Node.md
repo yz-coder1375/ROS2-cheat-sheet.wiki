@@ -82,8 +82,8 @@ Here is how we should add the dependencies in the XML file:
 ```
 
 Finally we can build our package using colcon and run the publisher node.
+> Make sure that you have sourced the .bashrc file
 
-***
 ### Some notes 
 
 We can listen to the topic using:
