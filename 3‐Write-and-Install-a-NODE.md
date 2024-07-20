@@ -71,7 +71,7 @@ setup(
 )
 
 ```
-After installing the node you should have an executable file with the name of your node in this directory: `~/your_ws/install/your_pkg/lib/your_pkg`
+After installing the node you should have an executable file with the name of your executable in this directory: `~/your_ws/install/your_pkg/lib/your_pkg`
 ## Run the NODE
 You first need to build the ws:
 ```
