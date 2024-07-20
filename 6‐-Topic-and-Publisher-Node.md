@@ -81,3 +81,18 @@ Here is how we should add the dependencies in the XML file:
 ```
 
 Finally we can build our package using colcon and run the publisher node.
+
+***
+### Some notes 
+
+We can listen to the topic using:
+
+```
+ros2 topic echo topic_name
+```
+
+We can find about the interfaces structure by:(example)
+
+```
+ros2 interface show ros2 interface show example_interfaces/msg/String
+```
