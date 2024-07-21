@@ -84,7 +84,7 @@ Here is how we should add the dependencies in the XML file:
 Finally we can build our package using colcon and run the publisher node.
 > Make sure that you have sourced the .bashrc file
 
-### Some notes 
+### Some CLI commands for topics 
 * Running the `ros2 topic list` command in a new terminal will return a list of all the topics currently active in the system:
 ```
 /parameter_events
