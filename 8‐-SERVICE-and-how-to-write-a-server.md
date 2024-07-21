@@ -1,0 +1,2 @@
+# service
+When nodes communicate using services, the node that sends a request for data is called the **client** node, and the one that responds to the request is the **service** node. The structure of the request and response is determined by a **.srv** file.
