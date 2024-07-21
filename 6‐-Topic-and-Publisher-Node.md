@@ -85,15 +85,53 @@ Finally we can build our package using colcon and run the publisher node.
 > Make sure that you have sourced the .bashrc file
 
 ### Some notes 
+* Running the `ros2 topic list` command in a new terminal will return a list of all the topics currently active in the system:
+```
+/parameter_events
+ /robot_news
+ /rosout
+```
+* `ros2 topic list -t` will return the same list of topics, this time with the topic type appended in brackets:
+```
+/parameter_events [rcl_interfaces/msg/ParameterEvent]
+/robot_news [example_interfaces/msg/String]
+/rosout [rcl_interfaces/msg/Log]
+```
 
-We can listen to the topic using:
+
+* We can listen to the topic using:
 
 ```
 ros2 topic echo topic_name
 ```
 
-We can find about the interfaces structure by:(example)
+* We can find about the interfaces structure by:(example)
 
 ```
-ros2 interface show ros2 interface show example_interfaces/msg/String
+ros2 interface show example_interfaces/msg/String
 ```
+
+* Topics don’t have to only be one-to-one communication; they can be one-to-many, many-to-one, or many-to-many. Another way to look at this is running:
+```
+ros2 topic info /<topic_name>
+```
+you will get s.th like this:
+
+```
+Type: example_interfaces/msg/String
+Publisher count: 1
+Subscription count: 0
+
+```
+
+* After having the message structure, you can publish data to a topic directly from the command line using:
+
+```
+ros2 topic pub <topic_name> <msg_type> '<args>'
+```
+
+* You can view the rate at which data is published using:
+```
+ros2 topic hz /topic_name
+```
+
